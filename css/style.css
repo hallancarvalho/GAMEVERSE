@@ -153,3 +153,36 @@ footer {
         padding: 40px 7%;
     }
 }
+
+/* TEMA CLARO */
+body.light-mode {
+    background-color: #f4f4fa;
+    color: #171725;
+}
+
+body.light-mode .navbar,
+body.light-mode footer {
+    background-color: #ffffff;
+}
+
+body.light-mode .menu a {
+    color: #171725;
+}
+
+body.light-mode .hero {
+    background: linear-gradient(120deg, #eee5ff, #f5f5ff);
+}
+
+body.light-mode .hero p,
+body.light-mode .game-info p {
+    color: #444455;
+}
+
+body.light-mode .game-card {
+    background: #ffffff;
+}
+
+body.light-mode .sobre-resumo {
+    color: #171725;
+}
+
