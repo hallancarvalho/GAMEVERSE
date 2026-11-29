@@ -51,3 +51,10 @@ if (saudacaoButton) {
         }
     });
 }
+// ANO AUTOMÁTICO NO RODAPÉ
+
+const anoAtual = document.getElementById("anoAtual");
+
+if (anoAtual) {
+    anoAtual.textContent = new Date().getFullYear();
+}
