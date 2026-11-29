@@ -31,3 +31,23 @@ if (
         conteudoSensivel.style.filter = "blur(8px)";
     }
 }
+
+// SAUDAÇÃO PERSONALIZADA
+
+const nomeUsuario = document.getElementById("nomeUsuario");
+const saudacaoButton = document.getElementById("saudacaoButton");
+const mensagemSaudacao = document.getElementById("mensagemSaudacao");
+
+if (saudacaoButton) {
+    saudacaoButton.addEventListener("click", function() {
+        const nome = nomeUsuario.value.trim();
+
+        if (nome !== "") {
+            mensagemSaudacao.textContent =
+                "Olá, " + nome + "! Seja bem-vindo ao GAMEVERSE!";
+        } else {
+            mensagemSaudacao.textContent =
+                "Por favor, digite seu nome.";
+        }
+    });
+}
