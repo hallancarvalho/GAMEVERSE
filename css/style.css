@@ -1,1 +1,155 @@
-/* Estilos principais do GAMEVERSE */
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0b14;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* MENU */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: #12121f;
+    border-bottom: 1px solid #292943;
+}
+
+.logo {
+    color: #a855f7;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #a855f7;
+}
+
+button {
+    background: #a855f7;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* APRESENTAÇÃO */
+.hero {
+    min-height: 430px;
+    padding: 100px 8%;
+    background: linear-gradient(120deg, #19132e, #101025);
+}
+
+.destaque {
+    color: #a855f7;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.hero p {
+    max-width: 550px;
+    color: #c5c5d6;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 12px 22px;
+    background: #9333ea;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #7e22ce;
+    transform: translateY(-3px);
+}
+
+/* DESTAQUES */
+.destaques,
+.sobre-resumo {
+    padding: 65px 8%;
+}
+
+.destaques h2,
+.sobre-resumo h2 {
+    margin-bottom: 25px;
+}
+
+.game-card {
+    background: linear-gradient(120deg, #251544, #15152b);
+    border: 1px solid #59328b;
+    border-radius: 12px;
+    padding: 35px;
+    max-width: 650px;
+}
+
+.game-info h3 {
+    color: #c084fc;
+    font-size: 27px;
+}
+
+.game-info p {
+    color: #d0d0df;
+}
+
+/* RODAPÉ */
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #12121f;
+    color: #9999aa;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .destaques,
+    .sobre-resumo {
+        padding: 40px 7%;
+    }
+}
