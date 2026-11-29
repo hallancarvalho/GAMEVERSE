@@ -1,0 +1,1 @@
+// Funcionalidades principais do GAMEVERSE
