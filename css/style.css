@@ -130,17 +130,20 @@ footer {
 /* RESPONSIVIDADE */
 @media (max-width: 650px) {
     .navbar {
-        flex-wrap: wrap;
-        gap: 15px;
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 5%;
     }
 
     .menu {
         width: 100%;
-        justify-content: space-between;
-        gap: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
     }
 
     .hero {
+        min-height: auto;
         padding: 65px 7%;
     }
 
@@ -148,11 +151,24 @@ footer {
         font-size: 30px;
     }
 
+    .hero p {
+        font-size: 15px;
+    }
+
     .destaques,
     .sobre-resumo {
         padding: 40px 7%;
     }
+
+    .game-card {
+        padding: 25px;
+    }
+
+    .game-info h3 {
+        font-size: 23px;
+    }
 }
+
 
 /* TEMA CLARO */
 body.light-mode {
