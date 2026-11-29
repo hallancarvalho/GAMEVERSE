@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -9,12 +10,12 @@
 <body>
 
     <header>
-        <nav class="navbar">
+        <nav class="navbar" aria-label="Navegação principal">
             <a href="index.html" class="logo">GAMEVERSE</a>
 
             <div class="menu">
                 <a href="index.html">Início</a>
-                <a href="jogos.html">Jogos</a>
+                <a href="jogos.html" aria-current="page">Jogos</a>
                 <a href="sobre.html">Sobre</a>
             </div>
 
@@ -29,7 +30,7 @@
             <p>Conheça nossos jogos e descubra novas experiências.</p>
         </section>
 
-        <section class="destaques">
+        <section class="destaques catalogo-jogos">
             <h2>Todos os jogos</h2>
 
             <div class="game-card">
@@ -38,16 +39,20 @@
                     <p>Gênero: Ação e sobrevivência</p>
                     <p>Classificação indicativa: 10 anos</p>
                     <p>Escape de uma cidade futurista e sobreviva aos desafios.</p>
-                    <a href="neon-escape.html" class="botao">Conhecer jogo</a>
+
+                    <a href="neon-escape.html" class="botao">
+                        Conhecer jogo
+                    </a>
                 </div>
             </div>
 
-            <div class="game-card" style="margin-top: 20px;">
+            <div class="game-card">
                 <div class="game-info">
                     <h3>DUNGEON QUEST</h3>
                     <p>Gênero: Aventura e exploração</p>
                     <p>Classificação indicativa: 12 anos</p>
                     <p>Explore masmorras e enfrente desafios misteriosos.</p>
+
                     <span class="botao">Em breve</span>
                 </div>
             </div>
@@ -55,7 +60,7 @@
     </main>
 
     <footer>
-        <p>GAMEVERSE © 2026 - Projeto acadêmico ADS</p>
+        <p>GAMEVERSE © <span id="anoAtual"></span> - Projeto acadêmico ADS</p>
     </footer>
 
     <script src="js/script.js"></script>

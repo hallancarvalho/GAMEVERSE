@@ -202,3 +202,11 @@ body.light-mode .sobre-resumo {
     color: #171725;
 }
 
+/* CATÁLOGO DE JOGOS */
+.catalogo-jogos .game-card + .game-card {
+    margin-top: 20px;
+}
+
+.game-card {
+    width: 100%;
+}

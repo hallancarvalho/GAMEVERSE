@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -9,13 +10,13 @@
 <body>
 
     <header>
-        <nav class="navbar">
+        <nav class="navbar" aria-label="Navegação principal">
             <a href="index.html" class="logo">GAMEVERSE</a>
 
             <div class="menu">
                 <a href="index.html">Início</a>
                 <a href="jogos.html">Jogos</a>
-                <a href="sobre.html">Sobre</a>
+                <a href="sobre.html" aria-current="page">Sobre</a>
             </div>
 
             <button id="themeButton">Tema Claro</button>
@@ -54,11 +55,18 @@
             <h2>Tecnologias utilizadas</h2>
 
             <p>HTML5, CSS3, JavaScript, Construct 3 e GitHub.</p>
+
+            <h2>Nosso compromisso</h2>
+
+            <p>
+                Criar uma plataforma organizada, intuitiva e responsiva,
+                proporcionando uma boa experiência em diferentes dispositivos.
+            </p>
         </section>
     </main>
 
     <footer>
-        <p>GAMEVERSE © 2026 - Projeto acadêmico ADS</p>
+        <p>GAMEVERSE © <span id="anoAtual"></span> - Projeto acadêmico ADS</p>
     </footer>
 
     <script src="js/script.js"></script>
